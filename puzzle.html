@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+	<html lang="en">
+		<head>
+			<meta charset="utf-8">
+			<title>Flexbox Assignment</title>
+		</head>
+		<body>
+            <style>
+                * {
+                    box-sizing: border-box;
+                    margin: 0;
+                    padding: 0;
+                    }
+
+                body {
+                    font-family: Arial, sans-serif;
+                    background-color: #f4f4f9;
+                    color: #333;
+                    padding: 20px;
+                    }
+
+                .grid-container {
+                    display: grid;
+                    grid-template-columns: 1fr 2fr;
+                    grid-template-areas:
+                        "header header"
+                        "info   image"
+                        "footer footer";
+                    gap: 20px;
+                    max-width: 900px;
+                    margin: 0 auto;
+                    }
+
+                .grid-item {
+                    background-color: #ffffff;
+                    padding: 20px;
+                    border-radius: 8px;
+                    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+                    }
+
+                .header {
+                    grid-area: header;
+                    background-color: #2c3e50;
+                    color: #ffffff;
+                    text-align: center;
+                    }
+
+                .info {
+                    grid-area: info;
+                    }
+
+                .info h2 {
+                    margin-bottom: 10px;
+                    color: #2c3e50;
+                    }
+
+                .image {
+                    grid-area: image;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                    }
+
+                .image img {
+                    max-width: 100%;
+                    height: auto;
+                    border-radius: 6px;
+                    margin-top: 10px;
+                    }
+
+                .footer {
+                    grid-area: footer;
+                    text-align: center;
+                    font-size: 0.9em;
+                    color: #666;
+                    }
+
+                .puzzle-flex {
+                    margin-top: 1rem;
+                    display: flex;
+                    flex-wrap: wrap;
+                    width: 600px;
+                    max-width: 100%;
+                    aspect-ratio: 600 / 399;
+                    margin-inline: auto;
+                    border: 3px solid;
+                    border-radius: 10px;
+                    overflow: hidden;
+                } 
+                
+                .puzzle-piece {
+                    flex: 0 0 33.3333%;
+                    width: 33.3333%;
+                    height: 33.3333%;
+                    object-fit: cover;
+                    display: block;
+                }
+
+                .piece-d { order: 1; }
+                .piece-a { order: 2; }
+                .piece-g { order: 3; }
+                .piece-j { order: 4; }
+                .piece-b { order: 5; }
+                .piece-c { order: 6; }
+                .piece-f { order: 7; }
+                .piece-i { order: 8; }
+                .piece-e { order: 9; }
+
+                .piece-faulty {
+                    display: none;
+                }
+            </style>
+			<main>
+                <div class="grid-container">
+    <header class="grid-item header">
+      <h1>Grosso Ayla Elisa</h1>
+    </header>
+
+    <section class="grid-item info">
+      <h2>Selected Puzzle</h2>
+      <p><strong>Puzzle Name:</strong> Fish</p>
+    </section>
+
+    <section class="grid-item image">
+      <h2>Puzzle Images</h2>
+      <img src="puzzle3_A.jpg" alt="Selected puzzle">
+      <img src="puzzle3_B.jpg" alt="Selected puzzle">
+      <img src="puzzle3_C.jpg" alt="Selected puzzle">
+      <img src="puzzle3_D.jpg" alt="Selected puzzle">
+      <img src="puzzle3_E.jpg" alt="Selected puzzle">
+      <img src="puzzle3_F.jpg" alt="Selected puzzle">
+      <img src="puzzle3_G.jpg" alt="Selected puzzle">
+      <img src="puzzle3_H.jpg" alt="Selected puzzle">
+      <img src="puzzle3_I.jpg" alt="Selected puzzle">
+      <img src="puzzle3_J.jpg" alt="Selected puzzle">
+    </section>
+
+    <footer class="grid-item footer">
+      <p>Assignment Date: December 24, 2026</p>
+    </footer>
+  </div>
+                <section>
+                    <div class="puzzle-flex">
+                        <img src="puzzle3_D.jpg" alt="Fish puzzle piece D" class="puzzle-piece piece-d"/>
+                        <img src="puzzle3_A.jpg" alt="Fish puzzle piece A" class="puzzle-piece piece-a"/>
+                        <img src="puzzle3_G.jpg" alt="Fish puzzle piece G" class="puzzle-piece piece-g"/>
+                        <img src="puzzle3_J.jpg" alt="Fish puzzle piece J" class="puzzle-piece piece-j"/>
+                        <img src="puzzle3_B.jpg" alt="Fish puzzle piece B" class="puzzle-piece piece-b"/>
+                        <img src="puzzle3_C.jpg" alt="Fish puzzle piece C" class="puzzle-piece piece-c"/>
+                        <img src="puzzle3_F.jpg" alt="Fish puzzle piece F" class="puzzle-piece piece-f"/>
+                        <img src="puzzle3_I.jpg" alt="Fish puzzle piece I" class="puzzle-piece piece-i"/>
+                        <img src="puzzle3_E.jpg" alt="Fish puzzle piece E" class="puzzle-piece piece-e"/>
+                        <img src="puzzle3_H.jpg" alt="Fish puzzle piece H" class="piece-faulty"/>
+                    </div>
+                </section>
+            </main>
+        </body>
+	</html>
